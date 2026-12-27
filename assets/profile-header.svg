@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Yeshwanth P. — Full Stack Developer and AI Engineer</title>
+  <desc id="desc">A clean editorial-style developer banner with a warm ivory background, charcoal typography, and orange and teal geometric accents.</desc>
+  <rect width="1200" height="300" rx="22" fill="#F4F1E9"/>
+  <rect x="0" y="0" width="14" height="300" rx="7" fill="#D97745"/>
+  <circle cx="1040" cy="142" r="132" fill="#E6E0D3"/>
+  <circle cx="1040" cy="142" r="96" fill="none" stroke="#1F6F68" stroke-width="2" opacity=".75"/>
+  <circle cx="1040" cy="142" r="65" fill="none" stroke="#D97745" stroke-width="2" opacity=".8"/>
+  <path d="M930 142h220M1040 32v220" stroke="#1F6F68" stroke-width="1.5" opacity=".35"/>
+  <path d="M982 84l116 116M1098 84L982 200" stroke="#D97745" stroke-width="1.5" opacity=".45"/>
+  <rect x="72" y="54" width="150" height="28" rx="14" fill="#1F6F68"/>
+  <text x="147" y="73" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="2" fill="#FFFFFF">BUILD • LEARN • SHIP</text>
+  <text x="72" y="151" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="700" letter-spacing="-2" fill="#202522">YESHWANTH P.</text>
+  <text x="76" y="193" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="600" fill="#1F6F68">FULL STACK DEVELOPER  /  AI ENGINEER</text>
+  <text x="76" y="235" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#5C625D">Turning ideas into useful software, one iteration at a time.</text>
+  <text x="1125" y="274" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="11" letter-spacing="2" fill="#6D716B">INDEPENDENTLY CURIOUS · ALWAYS BUILDING</text>
+</svg>
